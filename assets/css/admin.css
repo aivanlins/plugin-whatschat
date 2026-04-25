@@ -1,0 +1,168 @@
+/* 
+ * ARQUIVO: admin.css 
+ * FUNÇÃO: Central de Designer Enterprise + Estética Restaurada (v3.4.0)
+ */
+
+/* 1. PADRONIZAÇÃO GLOBAL E ACABAMENTOS */
+.whatschat-admin, .whatschat-admin-post-ui {
+    margin-top: 30px;
+}
+
+#postbox-container-2 { min-width: 0; }
+
+/* Ocultar redundâncias mas manter funcionamento */
+body.post-type-whatschat_contact .postbox .handlediv,
+body.post-type-whatschat_contact .postbox-header .handle-order-higher,
+body.post-type-whatschat_contact .postbox-header .handle-order-lower { display: none !important; }
+
+/* 2. ESTRUTURA DE DESIGN UNIFICADA */
+.whatschat-header {
+    background: #ffffff; border: 1px solid #d8ecec; border-radius: 12px;
+    padding: 30px; margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+.whatschat-header h1 { margin: 0 0 6px; font-size: 32px; font-weight: 800; color: #1e2a2b; letter-spacing: -0.5px; }
+
+.whatschat-admin-layout { display: flex; gap: 24px; align-items: flex-start; }
+.whatschat-admin-sidebar {
+    width: 240px; background: #ffffff; border: 1px solid #d4ecec; border-radius: 12px;
+    position: sticky; top: 32px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03); overflow: hidden;
+}
+.whatschat-menu-item {
+    display: block; padding: 16px 20px; text-decoration: none; color: #3e5052; font-weight: 600; font-size: 14px;
+    border-bottom: 1px solid #e2f0f0; transition: all .2s;
+}
+.whatschat-menu-item:hover { background: #edfdfd; color: #0d7b7e; }
+.whatschat-menu-item.active { background: #0d7b7e; color: #ffffff; }
+
+/* 3. CARDS E FIELDS */
+.whatschat-card {
+    background: #ffffff; border: 1px solid #e3f0f0; border-radius: 12px;
+    margin-bottom: 24px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03); overflow: visible;
+}
+.whatschat-card-header { background: #fcfdfe; border-bottom: 1px solid #eef5f5; padding: 20px 24px; }
+.whatschat-card-header h2 { margin: 0; font-size: 18px; font-weight: 700; }
+
+.whatschat-field-row { display: grid; grid-template-columns: 280px 1fr; gap: 30px; padding: 24px; border-bottom: 1px solid #f2f7f7; }
+.whatschat-field-row:last-child { border-bottom: none; }
+.whatschat-field-row > label { font-weight: 600; color: #1e2a2b; font-size: 14px; padding-top: 10px; }
+
+/* RESTAURAÇÃO: Grade de Cores Premium (Print 2) */
+.wc-st-color-grid {
+    display: flex; flex-wrap: wrap; gap: 30px; margin: 10px 0;
+}
+.wc-st-color-item label { display: block; font-weight: 600; font-size: 12px; color: #4b6a6c; margin-bottom: 8px; }
+.wc-st-color-item input[type="color"] {
+    width: 60px; height: 35px; border: 1px solid #ddd; background:#fff; border-radius: 6px; cursor: pointer; padding: 2px;
+}
+
+/* 4. RESTAURAÇÃO: Accordions Gerenciar Campos (Print 1) */
+.whatschat-accordion-item {
+    border: 1px solid #e1e9e9; border-radius: 12px; margin-bottom: 12px; background: #fff; overflow: hidden;
+}
+.whatschat-accordion-trigger {
+    width: 100%; border: 0; background: #ffffff; padding: 15px 20px; display: flex; 
+    justify-content: space-between; align-items: center; cursor: pointer; border-left: 4px solid #cee4e4;
+    color: #1e3a3a; font-weight: 700; transition: background 0.2s;
+}
+.whatschat-accordion-trigger:hover { background: #f8ffff; }
+.whatschat-accordion-item.active { border-color: #0d7b7e; }
+.whatschat-accordion-item.active .whatschat-accordion-trigger { background: #f0fdf9; border-left-color: #0d7b7e; }
+.whatschat-accordion-content { display: none; padding: 20px; border-top: 1px solid #eef5f5; }
+.whatschat-accordion-item.active .whatschat-accordion-content { display: block; }
+
+.whatschat-field-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.whatschat-field-grid label { display: block; font-size: 12px; font-weight: 700; color: #5f7a7c; margin-bottom: 5px; }
+
+/* 5. RESTAURAÇÃO: Seletor de Ícones Premium (Print 3) */
+.whatschat-icon-selector {
+    display: inline-flex; background: #ffffff; border: 1px solid #e2ecec; border-radius: 15px; overflow: hidden;
+}
+.whatschat-icon-option { cursor: pointer; position: relative; }
+.whatschat-icon-option input[type="radio"] { position: absolute; opacity: 0; pointer-events: none; }
+.whatschat-icon-option .whatschat-icon-box {
+    display: flex; align-items: center; justify-content: center; width: 64px; height: 58px;
+    font-size: 24px; color: #4b6a6c; border-right: 1px solid #e2ecec; transition: all 0.2s;
+}
+.whatschat-icon-option:last-child .whatschat-icon-box { border-right: none; }
+.whatschat-icon-option input[type="radio"]:checked + .whatschat-icon-box {
+    background: #3b82f6; color: #ffffff;
+}
+
+/* Badge PRO Corporativo */
+.wc-pro-badge {
+    background: #0d7b7e !important; color: #fff !important; font-size: 10px !important; padding: 2px 8px !important;
+    border-radius: 6px !important; text-transform: uppercase !important; font-weight: 800 !important; margin-left: 8px !important;
+}
+
+/* 6. RESPONSIVIDADE */
+@media (max-width: 1000px) {
+    .whatschat-admin-layout { flex-direction: column; }
+    .whatschat-admin-sidebar { width: 100%; position: static; margin-bottom: 20px; }
+    .whatschat-field-row { grid-template-columns: 1fr; }
+}
+
+/* EXTENSION 3.5.1: TAG MARGINS & THEME FIX */
+
+.whatschat-tags-legend {
+    margin-top: 25px;
+    padding: 15px 20px;
+    background: #fcfdfe;
+    border: 1px solid #eef2f6;
+    border-radius: 12px;
+}
+
+.whatschat-tags-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 8px;
+}
+
+/* Inputs base */
+.whatschat-input,
+.whatschat-textarea,
+.whatschat-admin-content select,
+.whatschat-admin-content input[type="text"],
+.whatschat-admin-content input[type="number"],
+.whatschat-admin-content input[type="time"],
+.whatschat-admin-content input[type="url"],
+.whatschat-admin-content input[type="email"] {
+    width: 100%;
+    max-width: 100%;
+    min-height: 44px;
+    border: 1px solid #cadada;
+    border-radius: 8px;
+    padding: 10px 12px;
+    box-shadow: none;
+    background: #fff;
+}
+
+.whatschat-textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.whatschat-tags-legend h4 {
+    margin-top: 0;
+    color: #4b6a6c;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+.whatschat-labels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.whatschat-tag-item {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 11px;
+    padding: 6px 10px;
+    background: #fff;
+    border: 1px solid #dceaea;
+    border-radius: 6px;
+    color: #0b5e61;
+}
+
+/* Garante o header WhatsChat sem brigar com o WP Default Title bar */
+.post-type-whatschat_form .inner-h1 { display: none !important; }

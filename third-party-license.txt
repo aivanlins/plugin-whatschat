@@ -1,0 +1,19 @@
+WhatsChat - Third Party Licenses
+================================
+
+This plugin includes/uses third-party resources. The licenses below apply to those resources and are compatible with WordPress.org distribution when the plugin is licensed as GPLv2 or later.
+
+1) Remix Icon
+-------------
+Project: Remix Icon
+Website: https://remixicon.com/
+License: Apache License 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0
+
+How it is used:
+- The plugin loads Remix Icon styles from a public CDN:
+  https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css
+
+Notes:
+- Apache 2.0 is compatible with GPLv3.
+- This plugin is licensed as GPLv2 or later, which allows redistribution alongside Apache 2.0 licensed assets.
